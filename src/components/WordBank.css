@@ -1,0 +1,107 @@
+.word-bank-section {
+  background: linear-gradient(135deg, #5e35b1 0%, #7e57c2 100%);
+  border-radius: 25px;
+  padding: 0;
+  margin-bottom: 30px;
+  box-shadow: 0 15px 35px rgba(94, 53, 177, 0.4),
+              0 5px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  transform: translateZ(0);
+}
+
+.word-bank-header {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+  padding: 18px 30px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(220, 53, 69, 0.4), 
+              inset 0 -3px 10px rgba(0, 0, 0, 0.2),
+              inset 0 3px 10px rgba(255, 255, 255, 0.3);
+  border-bottom: 3px solid rgba(0, 0, 0, 0.1);
+}
+
+.word-bank-title {
+  color: white;
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.word-bank-content {
+  background: linear-gradient(135deg, #fffbea 0%, #fff9e6 100%);
+  padding: 40px;
+  position: relative;
+}
+
+.flying-character {
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  width: 150px;
+  height: 150px;
+  z-index: 10;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.15));
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+.words-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px 30px;
+  margin-bottom: 20px;
+}
+
+.word-item {
+  font-size: 22px;
+  font-weight: 600;
+  color: #2c3e50;
+  text-align: center;
+  padding: 8px;
+  transition: transform 0.2s;
+}
+
+.word-item:hover {
+  transform: scale(1.1);
+}
+
+.word-error {
+  color: #d32f2f;
+  font-weight: 700;
+}
+
+.word-bank-footer {
+  background: #fffbea;
+  padding: 15px 40px;
+  border-top: 2px dashed #d1c4e9;
+}
+
+.error-note {
+  color: #5e35b1;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  font-style: italic;
+}
+
+@media (max-width: 1200px) {
+  .words-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .words-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .trophy-decoration {
+    font-size: 80px;
+  }
+}

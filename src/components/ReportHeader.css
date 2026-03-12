@@ -1,0 +1,205 @@
+.report-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+}
+
+.academy-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.academy-logo {
+  width: 80px;
+  height: 80px;
+}
+
+.logo-icon {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 4px 8px rgba(255,255,255,0.3));
+}
+
+.academy-info h1 {
+  color: white;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0 0 5px 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  margin: 0;
+}
+
+.week-badge {
+  margin-left: auto;
+  background: white;
+  padding: 0;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+.week-label {
+  background: #ffd89b;
+  color: #5a4a2a;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 12px 24px;
+  border-radius: 50px 0 0 50px;
+}
+
+.week-dates {
+  background: white;
+  padding: 12px 24px;
+  border-radius: 0 50px 50px 0;
+  font-weight: 700;
+  color: #2c3e50;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.calendar-icon {
+  color: #ffa500;
+  font-size: 20px;
+}
+
+.student-section {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.student-card {
+  background: white;
+  border-radius: 25px;
+  padding: 20px 25px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  flex: 0.6;
+}
+
+.student-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.student-avatar img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: contain;
+  background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+  padding: 5px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.student-details {
+  flex: 1;
+}
+
+.student-name {
+  color: #2c3e50;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+}
+
+.student-meta {
+  display: flex;
+  gap: 40px;
+}
+
+.meta-item {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  border: none;
+  box-shadow: 0 4px 12px rgba(240, 147, 251, 0.3);
+}
+
+.meta-label {
+  font-weight: 700;
+}
+
+.sounds-practiced-card {
+  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+  border-radius: 25px;
+  padding: 35px 40px;
+  box-shadow: 0 12px 30px rgba(250, 112, 154, 0.4),
+              0 5px 15px rgba(254, 225, 64, 0.3);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transform: translateZ(0);
+}
+
+.sounds-title {
+  color: white;
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0 0 25px 0;
+  text-align: center;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+  letter-spacing: 0.5px;
+}
+
+.letter-tiles {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.letter-tile {
+  width: 100px;
+  height: 100px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56px;
+  font-weight: 900;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25),
+              inset 0 -3px 8px rgba(0, 0, 0, 0.2),
+              inset 0 3px 8px rgba(255, 255, 255, 0.3);
+  transition: transform 0.3s ease;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.letter-tile:hover {
+  transform: translateY(-5px) scale(1.05);
+}
+
+.tile-color-0 {
+  background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);
+}
+
+.tile-color-1 {
+  background: linear-gradient(135deg, #66bb6a 0%, #43a047 100%);
+}
+
+.tile-color-2 {
+  background: linear-gradient(135deg, #ab47bc 0%, #8e24aa 100%);
+}
